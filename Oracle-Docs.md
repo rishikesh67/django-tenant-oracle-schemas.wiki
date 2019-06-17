@@ -100,7 +100,7 @@ Query 1 OK: , 1 row affected
 
 13. `sELECT * FROM users;`
 
-``bash
+```bash
 1	"F L1"
 ```
 
